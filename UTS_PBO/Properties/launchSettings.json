@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "UTS_PBO": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
